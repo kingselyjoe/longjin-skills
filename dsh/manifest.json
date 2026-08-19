@@ -1,0 +1,33 @@
+{
+  "schema": "dsh-skill-collection/v1",
+  "name": "longjin-skills",
+  "version": "1.0.0-dsh.1",
+  "skills": [
+    "longjin-article-illustrator",
+    "longjin-comic",
+    "longjin-compress-image",
+    "longjin-cover-image",
+    "longjin-danger-gemini-web",
+    "longjin-danger-x-to-markdown",
+    "longjin-diagram",
+    "longjin-electron-extract",
+    "longjin-format-markdown",
+    "longjin-image-gen",
+    "longjin-infographic",
+    "longjin-markdown-to-html",
+    "longjin-post-to-wechat",
+    "longjin-post-to-weibo",
+    "longjin-post-to-x",
+    "longjin-slide-deck",
+    "longjin-translate",
+    "longjin-url-to-markdown",
+    "longjin-wechat-summary",
+    "longjin-xhs-images",
+    "longjin-youtube-transcript"
+  ],
+  "runtime": {
+    "python": ">=3.10",
+    "node": ">=20",
+    "commands_any": ["bun", "npx"]
+  }
+}
