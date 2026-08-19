@@ -20,6 +20,7 @@ jobs:
       - run: python -m compileall -q scripts tests
       - run: python -m unittest discover -s tests -v
       - run: python scripts/dsh_manager.py doctor --source-only
+      - run: bash -n install-dsh.sh
 
   node-tests:
     runs-on: ubuntu-latest
